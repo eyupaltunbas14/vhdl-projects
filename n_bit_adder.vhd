@@ -1,7 +1,7 @@
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 
-entity nbit_adder is
+entity n_bit_adder is
     generic (
         N : integer := 4
     ); 
@@ -12,9 +12,9 @@ entity nbit_adder is
         toplam_o : out std_logic_vector (N-1 downto 0);
         elde_o   : out std_logic
     );
-end nbit_adder;
+end n_bit_adder;
 
-architecture Behavioral of nbit_adder is
+architecture Behavioral of n_bit_adder is
 
 
     component full_adder is
@@ -50,4 +50,4 @@ begin
         );
     end generate;
 
-end Behavioral
+end architecture Behavioral;
