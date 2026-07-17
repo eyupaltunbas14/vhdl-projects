@@ -16,7 +16,7 @@ end nbit_adder;
 
 architecture Behavioral of nbit_adder is
 
-    -- FULL_ADDER KOMPONENTÝ
+
     component full_adder is
         port ( 
             a_i      : in std_logic;
@@ -27,18 +27,18 @@ architecture Behavioral of nbit_adder is
         );
     end component;
 
-    -- Elde iletimini saðlayan ara sinyaller (N+1 bitlik zincir)
+
     signal temp_elde : std_logic_vector (N downto 0) := (others => '0');
 
 begin
 
-    -- Giriþ elde bilgisini zincirin baþýna baðla
+   
     temp_elde(0) <= elde_i;
     
-    -- Zincirin sonundaki elde çýkýþýný ana çýkýþa baðla
+ 
     elde_o <= temp_elde(N);
 
-    -- N adet Full Adder'ý birbirine baðlayan döngü
+    -- n adet full adderi baglayan döngü
     FULL_ADDER_GEN: for k in 0 to N-1 generate
         full_adder_k : full_adder
         port map( 
@@ -50,4 +50,4 @@ begin
         );
     end generate;
 
-end Behavioral;
+end Behavioral
