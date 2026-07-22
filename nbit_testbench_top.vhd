@@ -50,7 +50,7 @@ begin
     BTNL <= '1';
     wait for 20 ns;
 
-    -- Artan deðerler
+    -- Artan deÃ°erler
     for i in 0 to 255 loop
         SW(7 downto 0)  <= SW(7 downto 0) + 1;
         SW(15 downto 8) <= SW(15 downto 8) + 2;
@@ -58,7 +58,7 @@ begin
         wait for 20 ns;
     end loop;
 
-    -- Azalan deðerler
+    -- Azalan deÃ°erler
     for i in 0 to 255 loop
         SW(7 downto 0)  <= SW(7 downto 0) - 1;
         SW(15 downto 8) <= SW(15 downto 8) - 2;
