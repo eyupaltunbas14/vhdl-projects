@@ -51,3 +51,4 @@ elde_o => ikinci_elde
 elde_o	<= ilk_elde or ikinci_elde;
 
 end Behavioral;
+--
