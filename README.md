@@ -1,3 +1,38 @@
 # vhdl-projects
-AMD Vivado Xilinx 2022.2 sürümünde VHDL öğrenme sürecinde yazdığım bazı kodlar.
-VHDL projects and code examples developed during my learning process with AMD Xilinx Vivado 2022.2.
+# VHDL Projects
+
+A collection of VHDL projects and code examples developed during my
+learning process using AMD Xilinx Vivado 2022.2.
+
+## Projects
+
+- Half Adder
+- Full Adder
+- N-Bit Adder
+- 2x1 Multiplexer
+- 4-Bit Counter
+- Timer / Counter
+- Enable D-Latch
+- 4-Bit ALU
+- FSM-Based Debounce Circuit
+
+## Topics Covered
+
+- Combinational Logic
+- Sequential Logic
+- Arithmetic Logic
+- Generic and Generate Structures
+- Counters and Timers
+- Latches
+- Finite State Machines (FSM)
+- Testbench and Behavioral Simulation
+
+## Tools
+
+- VHDL
+- AMD Xilinx Vivado 2022.2
+
+## Verification
+
+The designs were tested using VHDL testbenches and behavioral simulations
+in Vivado.
