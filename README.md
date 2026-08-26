@@ -15,6 +15,7 @@ learning process using AMD Xilinx Vivado 2022.2.
 - Enable D-Latch
 - 4-Bit ALU
 - FSM-Based Debounce Circuit
+- ICT machine example
 
 ## Topics Covered
 
