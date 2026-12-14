@@ -36,7 +36,7 @@ begin
             video_on => video_on
         );
 
-    -- Gri seviye kaynağı (kamera gelince bu blok kameranın Y çıkışıyla değişecek)
+    -- Gri seviye kaynagi (kamera gelince bu blok kameranin Y cikisi ile degisecek)
     u_pat : entity work.test_pattern
         port map (
             h_count  => h_count,
@@ -46,7 +46,7 @@ begin
             y        => y_s
         );
 
-    -- 8 bit gri -> 4 bit/kanal VGA çıkışı (üst 4 bit)
+    -- 8 bit gri yi  4 bit VGA cikisi (Ã¼st 4 bit) dÃ¶nÃ¼yor
     process(clk)
     begin
         if rising_edge(clk) then
