@@ -7,21 +7,21 @@ entity vga_sync is
         clk       : in  STD_LOGIC;
         reset     : in  STD_LOGIC;
 
-        h_count   : out UNSIGNED(9 downto 0); --O anki piksel ve satýr konumlarý
-        v_count   : out UNSIGNED(9 downto 0); --O anki piksel ve satýr konumlarý
+        h_count   : out UNSIGNED(9 downto 0); --O anki piksel ve satir konumlari
+        v_count   : out UNSIGNED(9 downto 0); --O anki piksel ve satir konumlari
 
         hsync     : out STD_LOGIC; -- VGA senkron sinyalleri.
         vsync     : out STD_LOGIC; -- VGA senkron sinyalleri.
-        video_on  : out STD_LOGIC  -- Ekranýn görünür alanýnda olup olmadýðýný söyler.
+        video_on  : out STD_LOGIC  -- Ekranin gÃ¶rÃ¼nÃ¼r alaninda olup olmadiÄŸini gosterir
     );
 end vga_sync;
 
 architecture Behavioral of vga_sync is
 
-    signal pixel_div : integer range 0 to 3 := 0; -- 0 dan 3 e sayýyor ,100 MHz i 25 e indirmek icin
+    signal pixel_div : integer range 0 to 3 := 0; -- 0 dan 3 e sayiyor ,100 MHz i 25 e indirmek icin
 
-    signal h_cnt : integer range 0 to 799 := 0; -- 0-799 arasý yatay sayaç. Toplam 800 piksel.
-    signal v_cnt : integer range 0 to 524 := 0; -- 0-524 arasý dikey sayaç. Toplam 525 satýr
+    signal h_cnt : integer range 0 to 799 := 0; -- 0-799 arasi yatay sayac. Toplam 800 piksel.
+    signal v_cnt : integer range 0 to 524 := 0; -- 0-524 arasi dikey sayac. Toplam 525 satir
 
 begin
 
@@ -62,7 +62,7 @@ begin
     end process;
 
 
-    -- sayaç çýkýþlarý
+    -- sayaÃ§ Ã§Ã½kÃ½Ã¾larÃ½
 
     h_count <= to_unsigned(h_cnt, 10);
     v_count <= to_unsigned(v_cnt, 10);
@@ -80,7 +80,7 @@ begin
              else '1';
 
 
-    -- görünen ekran
+    -- gÃ¶rÃ¼nen ekran
 
     video_on <= '1' when (h_cnt < 640 and v_cnt < 480)
                 else '0';
